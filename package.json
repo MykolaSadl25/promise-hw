@@ -1,0 +1,29 @@
+{
+  "name": "promise-hw",
+  "version": "1.0.0",
+  "description": "",
+  "browserslist": "> 0.5%, last 2 versions, not dead",
+  "scripts": {
+    "dev":"npx parcel src/index.html",
+    "build":"parcel build src/index.html --public-url /promise-hw/",
+    "predeploy":"npm run build",
+    "deploy":"gh-pages -d dist"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MykolaSadl25/promise-hw.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/MykolaSadl25/promise-hw/issues"
+  },
+  "homepage": "https://github.com/MykolaSadl25/promise-hw#readme",
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  },
+  "dependencies": {
+    "gh-pages": "^6.3.0"
+  }
+}
